@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "termol"
+version = "0.1.0"
+description = "Terminal-based Textual UI wrapper around PyMOL."
+readme = "README.md"
+authors = [
+  { name = "Jinyuan Sun", email = "jysun@im.ac.cn" },
+]
+requires-python = ">=3.10"
+dependencies = [
+  "textual>=0.70.0",
+  "rich-pixels>=3.0.0",
+  "Pillow>=10.0.0",
+  # PyMOL is installed via conda (see README), not PyPI.
+]
+
+[project.urls]
+Homepage = "https://github.com/JinyuanSun/termol"
+Repository = "https://github.com/JinyuanSun/termol.git"
+
+[project.scripts]
+termol = "termol.app:main"
